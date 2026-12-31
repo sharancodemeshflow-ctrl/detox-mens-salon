@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    color: #26352A;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .container-salon {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-dark-green px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-white transition-all duration-300 ease-smooth hover:bg-deep-green hover:shadow-card active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-dark-green/25 bg-white px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-dark-green transition-all duration-300 ease-smooth hover:border-dark-green hover:bg-secondary/50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+  }
+
+  .btn-soft {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-6 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-dark-green transition-all duration-300 ease-smooth hover:bg-primary/60 hover:text-deep-green active:scale-[0.98];
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-dark-green;
+  }
+
+  .section-title {
+    @apply font-heading text-3xl font-semibold leading-[1.15] tracking-tight text-ink sm:text-4xl lg:text-[2.75rem];
+  }
+
+  .editorial-card {
+    @apply rounded-[1.25rem] border border-border bg-white shadow-soft transition-all duration-500 ease-smooth hover:-translate-y-1 hover:shadow-card;
+  }
+
+  .input-luxury {
+    @apply w-full rounded-xl border border-border bg-light-bg/60 px-4 py-3.5 text-sm text-ink placeholder:text-muted-ink/60 transition-all duration-200 focus:border-dark-green focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary/25;
+  }
+}
+
+/* Subtle organic ambient motion for hero media */
+@keyframes slowFloat {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    transform: scale(1.03) translateY(-4px);
+  }
+}
+
+.hero-image-drift {
+  animation: slowFloat 16s ease-in-out infinite;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5FAF3;
+}
+::-webkit-scrollbar-thumb {
+  background: #A8D5A2;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #315B3B;
+}
+
+/* Date and time picker polish */
+input[type='date']::-webkit-calendar-picker-indicator,
+input[type='time']::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.65;
+  transition: opacity 0.2s ease;
+}
+input[type='date']::-webkit-calendar-picker-indicator:hover,
+input[type='time']::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update domain URL upon production deployment
+Sitemap: https://detoxmenssalon.in/sitemap.xml
